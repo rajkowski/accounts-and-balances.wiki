@@ -16,3 +16,11 @@ Within a folder, the next level of organization is **Accounts**. Accounts could 
 Within accounts, here are the names of **Entities** which you pay or receive money from. Entities are generally organizations or individuals, however they can also be concepts like **Allowance** or **Pay Yourself Investing**.
 
 For each entity, you setup **Transactions**. Transactions can be one-time exchanges of money, or recurring over days, weeks, months, or years.
+
+## Example
+
+| Folder  | Account  | Entity                | Amount    | Frequency                     |
+|---------|----------|-----------------------|-----------|-------------------------------|
+| Personal| Checking | Auto Insurance Company| $1875.22  | Every 6 months, on the 15th   |
+| Personal| Checking | Gas Company           | $41.75    | Every month, on the 20th      |
+| Personal| Checking | Electric Company      | $234.17   | Every month, on the 26th      |
