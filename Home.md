@@ -22,13 +22,52 @@ Accounts and Balances organizes your information into these data types:
 
 ## How Accounts Work
 
-The App organizes finances by **Folders**, for example, you might have Personal and Business folders.
+### Folders
+
+The App organizes finances by **Folders**, for example, you might have Personal and Business folders or separate your Personal accounts into Brokerage, Retirement, and Crypto. I use a separate folder for Credit Cards so that I can track cash flow separately in my Personal account.
+
+Your folders might be organized similar to the following:
+
+| Folder     | Description |
+|:-----------|:------------|
+| Personal   | A folder for organizing checking, savings, and cash |
+| Brokerage  | A folder for managing investment accounts such as stocks, bonds, and mutual funds |
+| Retirement | A folder for tracking retirement accounts such as IRAs, 401(k)s, pensions, and other long-term savings plans |
+| Crypto       | For organizing digital assets like cryptocurrencies and tokens |
+| Credit Cards | For optionally tracking credit card accounts, balances, and payments, or just a subset of expenses like Streaming and Subscription Services |
+
+### Accounts
 
 Within a folder, the next level of organization is **Accounts**. Accounts could represent Checking, Savings, Cash, Stocks, Retirement, or other financial relationships you may have.
 
+The name of personal accounts could be generic like Checking or Savings, or specific like the name of the banking institution:
+
+| Personal Account    | Description |
+|:-----------|:------------|
+| Checking | A transactional account for everyday spending, bill payments, and direct deposits |
+| Savings  | A deposit account for storing money securely, earning interest, and building an emergency fund or saving for future goals |
+| Cash     | Physical currency on hand, used for everyday purchases, small transactions, or situations where electronic payment is not accepted |
+
+The name of brokerage accounts could be generic like Stocks or Mutual Funds, or specific like the name of the investment institution:
+
+| Brokerage Account    | Description |
+|:-----------|:------------|
+| Stocks | An investment account for buying, holding, and selling shares of publicly traded companies |
+| Mutual Funds | An account for investing in professionally managed portfolios of stocks, bonds, or other assets |
+| Government Securities | An account for investing in debt instruments issued by governments, such as Treasury bonds, bills, or notes |
+
+The name of retirement accounts could be generic like 401k or IRA, or specific like the name of the investment institution:
+
+| Retirement Account    | Description |
+|:-----------|:------------|
+| 401k  | A retirement savings account sponsored by an employer, allowing you to contribute pre-tax income and invest for long-term growth, often with employer matching and tax advantages |
+| IRA    | A tax-advantaged investment account designed to help you save for retirement |
+
+### Entities
+
 Within accounts, here are the names of **Entities** which you pay or receive money from. Entities are generally organizations or individuals, however they can also be concepts like **Allowance** or **Pay Yourself Investing**.
 
-For each entity, you setup **Transactions**. Transactions can be one-time exchanges of money, or recurring over days, weeks, months, or years.
+For each entity, you setup **Transactions** or **Schedules**. Transactions can be one-time exchanges of money, or recurring schedules over days, weeks, months, or years.
 
 Using a familiar interface, the app organizes the data entered into a list, similar to this table:
 
