@@ -24,36 +24,39 @@ Accounts and Balances organizes your information into these data types:
 
 ### Folders
 
-The App organizes finances by **Folders**, for example, you might have Personal and Business folders or separate your Personal accounts into Brokerage, Retirement, and Crypto. I use a separate folder for Credit Cards so that I can track cash flow separately in my Personal account.
+The App organizes finances by **Folders**, for example, you might have Banking, Brokerage, Retirement, and Crypto folders. Add a folder for Credit Cards to track balances separately. Add folders for Home, Auto, and Health... For Home and Auto you can track the value of assets themselves and any loans. For Health you can add Health Savings Accounts (HSAs) or other health-related financial accounts.
 
 Your folders might be organized similar to the following:
 
 | Folder     | Description |
 |:-----------|:------------|
-| Personal   | A folder for organizing checking, savings, and cash |
+| Banking   | A folder for organizing checking, savings, and cash |
 | Brokerage  | A folder for managing investment accounts such as stocks, bonds, and mutual funds |
 | Retirement | A folder for tracking retirement accounts such as IRAs, 401(k)s, pensions, and other long-term savings plans |
 | Crypto       | For organizing digital assets like cryptocurrencies and tokens |
-| Credit Cards | For optionally tracking credit card accounts, balances, and payments, or just a subset of expenses like Streaming and Subscription Services |
+| Credit Cards | For optionally tracking credit card accounts, balances, and payments, especially reoccurring expenses |
+| Health      | For tracking Health Savings Accounts (HSAs), Flexible Spending Accounts (FSAs), and other health-related financial accounts |
+| Home       | For tracking assets and liabilities related to your residence, such as mortgage, property value, and home improvement expenses |
+| Auto        | For tracking vehicle-related assets and liabilities, such as car value, auto loans, maintenance, and insurance expenses |
 
 ### Accounts
 
 Within a folder, the next level of organization is **Accounts**. Accounts could represent Checking, Savings, Cash, Stocks, Retirement, or other financial relationships you may have.
 
-The name of personal accounts could be generic like Checking or Savings, or specific like the name of the banking institution:
+The name of banking accounts could be generic like Checking or Savings, or specific like the name of the banking institution:
 
-| Personal Account    | Description |
-|:-----------|:------------|
-| Checking | A transactional account for everyday spending, bill payments, and direct deposits |
-| Savings  | A deposit account for storing money securely, earning interest, and building an emergency fund or saving for future goals |
-| Cash     | Physical currency on hand, used for everyday purchases, small transactions, or situations where electronic payment is not accepted |
+| Banking Account | Description |
+|:----------------|:------------|
+| Checking        | A transactional account for everyday spending, bill payments, and direct deposits |
+| Savings         | A deposit account for storing money securely, earning interest, and building an emergency fund or saving for future goals |
+| Cash            | Physical currency on hand, used for everyday purchases, small transactions, or situations where electronic payment is not accepted |
 
 The name of brokerage accounts could be generic like Stocks or Mutual Funds, or specific like the name of the investment institution:
 
-| Brokerage Account    | Description |
-|:-----------|:------------|
-| Stocks | An investment account for buying, holding, and selling shares of publicly traded companies |
-| Mutual Funds | An account for investing in professionally managed portfolios of stocks, bonds, or other assets |
+| Brokerage Account     | Description |
+|:----------------------|:------------|
+| Stocks                | An investment account for buying, holding, and selling shares of publicly traded companies |
+| Mutual Funds          | An account for investing in professionally managed portfolios of stocks, bonds, or other assets |
 | Government Securities | An account for investing in debt instruments issued by governments, such as Treasury bonds, bills, or notes |
 
 The name of retirement accounts could be generic like 401k or IRA, or specific like the name of the investment institution:
@@ -73,10 +76,10 @@ Using a familiar interface, the app organizes the data entered into a list, simi
 
 | Folder  | Account  | Entity                | Transaction | Amount    | Frequency                     |
 |---------|----------|-----------------------|:-----------:|----------:|-------------------------------|
-| Personal| Checking | Auto Insurance Company| Pay         | $1875.22  | Every 6 months, on the 15th   |
-| Personal| Checking | Gas Company           | Pay         | $41.75    | Every month, on the 20th      |
-| Personal| Checking | Electric Company      | Pay         | $234.17   | Every month, on the 26th      |
-| Personal| Checking | Paycheck              | Receive     | $1712.50  | Every 2 weeks, on Tuesday     |
+| Banking| Checking | Auto Insurance Company| Pay         | $1875.22  | Every 6 months, on the 15th   |
+| Banking| Checking | Gas Company           | Pay         | $41.75    | Every month, on the 20th      |
+| Banking| Checking | Electric Company      | Pay         | $234.17   | Every month, on the 26th      |
+| Banking| Checking | Paycheck              | Receive     | $1712.50  | Every 2 weeks, on Tuesday     |
 
 ## How Balances Work
 
