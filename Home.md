@@ -23,6 +23,9 @@ Accounts and Balances organizes your information into these data types:
 - **Entities** - Within your accounts, those you pay or receive money from
 - **Transactions** - The financial events including dates and amounts
 - **Snapshots** - The balance history of your accounts
+- **Insights** - Monthly metrics and trend summaries that help you understand spending and income patterns
+- **Widgets** - Home Screen and desktop accessories for upcoming transactions and near-term account outlooks
+- **Notifications** - On-device alerts for balance thresholds and reminders
 
 ## How Accounts Work
 
@@ -46,6 +49,13 @@ Your folders might be organized similar to the following:
 ### Accounts
 
 Within a folder, the next level of organization is **Accounts**. Accounts could represent Checking, Savings, Cash, Stocks, Retirement, or other financial relationships you may have.
+
+Accounts can also be categorized by **type**:
+
+- **Assets** - Accounts that represent value you own (cash, checking, savings, investments)
+- **Liabilities** - Accounts that represent balances you owe (credit cards, loans, mortgages), shown with **Balance Due** context
+
+You can assign icons to accounts for faster visual recognition in lists and navigation.
 
 The name of banking accounts could be generic like Checking or Savings, or specific like the name of the banking institution:
 
@@ -76,6 +86,8 @@ Within accounts, here are the names of **Entities** which you pay or receive mon
 
 For each entity, you setup **Transactions** or **Schedules**. Transactions can be one-time exchanges of money, or recurring schedules over days, weeks, months, or years.
 
+When entering transactions, amount entry on iPhone uses a number keyboard for faster input. In entity lists, upcoming items show the next due date so future cash flow is easier to review.
+
 Using a familiar interface, the app organizes the data entered into a list, similar to this table:
 
 | Folder  | Account  | Entity                | Transaction | Amount    | Frequency                     |
@@ -86,6 +98,15 @@ Using a familiar interface, the app organizes the data entered into a list, simi
 | Banking| Checking | Paycheck              | Receive     | $1712.50  | Every 2 weeks, on Tuesday     |
 
 ## How Balances Work
+
+### Balance Charts and Trends
+
+The app includes multiple chart views to help you understand both short-term changes and long-term direction:
+
+- **Trend Charts** compare recent amounts with the same period in the prior year
+- **Range Pickers** let you view account and snapshot charts across multiple date windows, including all-time views
+- **Timeline Weekly Highlighting** keeps chart context aligned as you scroll through the timeline calendar
+- **Snapshot Detail** is denser at shorter date ranges so near-term balance movement is easier to inspect
 
 Over time, balances tend to drift from their actual account balances. This can be due to interest received, changes in transaction amounts, or missed transactions. Regular reconciliation helps ensure your financial records remain reliable and up-to-date.
 
@@ -98,3 +119,10 @@ To keep your account balances accurate, you can perform the following actions:
 - **Balance Adjustments**: Update the account balance and an automatic adjustment amount will be calculated
 
 Even if the balance is correct, you should still update the account balances and create balance snapshots as a record of when you confirmed the balance.
+
+### Notifications and Widgets
+
+For day-to-day monitoring, use notifications and widgets together:
+
+- Widgets can show due-today and due-tomorrow transactions, a 7-day threshold outlook, and upcoming transaction lists
+- Notifications can alert you when an account crosses a threshold or when balance reminders are due
