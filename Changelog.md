@@ -15,7 +15,7 @@ The app is designed for day-to-day finance tracking with these foundational feat
 - Use widgets and accessories for upcoming activity and near-term outlook
 - Use iPhone, iPad, and Mac experiences tailored for each platform
 
-## Release Changes
+## Release Notes
 
 ### Release 4.1
 
