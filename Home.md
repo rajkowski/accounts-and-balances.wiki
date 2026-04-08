@@ -10,6 +10,10 @@ Accounts and Balances helps with your day-to-day finances:
 2. **Budget Planning**: The records kept allow you to create realistic budgets and avoid overspending
 3. **Goal Setting**: Monitoring balances supports saving for future goals, such as vacations, investments, or emergency funds
 
+## Release Notes and Feature History
+
+- [Baseline Features and Release Changes](Changelog)
+
 ## Application Key Concepts
 
 Accounts and Balances organizes your information into these data types:
