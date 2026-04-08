@@ -12,7 +12,7 @@ Accounts and Balances helps with your day-to-day finances:
 
 ## Release Notes and Feature History
 
-- [Baseline Features and Release Changes](Changelog)
+- [Baseline Features and Release Notes](Changelog)
 
 ## Application Key Concepts
 

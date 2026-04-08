@@ -1,4 +1,4 @@
-# Accounts and Balances Baseline Features and Release Changes
+# Accounts and Balances Baseline Features and Release Notes
 
 This page summarizes the core capabilities of Accounts and Balances and what changed in each release.
 
