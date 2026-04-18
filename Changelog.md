@@ -17,6 +17,14 @@ The app is designed for day-to-day finance tracking with these foundational feat
 
 ## Release Notes
 
+### Release 5.0
+
+- Added AppleScript automation on macOS (after enabling AppleScript in Settings) to read, update, and create financial data from scripts and external tools
+- Improved the "All Upcoming" UI to show the related account and balance for clearer upcoming balance context
+- Added AppleScript support to list folders, accounts, entities, occurrences, and snapshots; look up balances and scheduled transactions; export data; and automate repetitive tasks
+- Added AppleScript support to update existing records, including balances, occurrence amounts, names, notes, and other supported properties
+- Added AppleScript support to create folders, accounts, entities, occurrences, and snapshots for imports, recurring workflows, and integrations
+
 ### Release 4.1
 
 - Improved and fixed the new widgets
