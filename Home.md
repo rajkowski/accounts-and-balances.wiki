@@ -1,8 +1,6 @@
 # Accounts and Balances Documentation
 
-<p align="center">
-    <img src="https://github.com/rajkowski/accounts-and-balances/blob/main/docs/assets/accounts-and-balances-app-icon.png" alt="Accounts and Balances App Icon" width="100" height="100">
-</p>
+<img src="https://github.com/rajkowski/accounts-and-balances/blob/main/docs/assets/accounts-and-balances-devices.png" alt="Accounts and Balances Screens">
 
 Accounts and Balances helps with your day-to-day finances:
 
