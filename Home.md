@@ -127,3 +127,7 @@ For day-to-day monitoring, use notifications and widgets together:
 
 - Widgets can show due-today and due-tomorrow transactions, a 7-day threshold outlook, and upcoming transaction lists
 - Notifications can alert you when an account crosses a threshold or when balance reminders are due
+
+<p align="center">
+    <img src="https://github.com/rajkowski/accounts-and-balances/blob/main/docs/assets/accounts-and-balances-widgets.png" alt="Accounts and Balances Widgets">
+</p>
