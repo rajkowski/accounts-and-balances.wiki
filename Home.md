@@ -129,5 +129,5 @@ For day-to-day monitoring, use notifications and widgets together:
 - Notifications can alert you when an account crosses a threshold or when balance reminders are due
 
 <p align="center">
-    <img src="https://github.com/rajkowski/accounts-and-balances/blob/main/docs/assets/accounts-and-balances-widgets.png" alt="Accounts and Balances Widgets" style="max-width:500px;max-height:423px;width:auto;height:auto">
+    <img src="https://github.com/rajkowski/accounts-and-balances/blob/main/docs/assets/accounts-and-balances-widgets.png" alt="Accounts and Balances Widgets">
 </p>
