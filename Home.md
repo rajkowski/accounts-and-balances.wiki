@@ -13,7 +13,7 @@ Accounts and Balances helps with your day-to-day finances:
 ## Release Notes and Feature History
 
 - [Baseline Features and Release Notes](Changelog)
-- [Check out the Accounts and Balances MCP Server for LLM Clients](https://github.com/rajkowski/accounts-and-balances-mcp-server#accounts-and-balances-mcp-server)
+- [Accounts and Balances MCP Server for LLM Clients](https://github.com/rajkowski/accounts-and-balances-mcp-server#accounts-and-balances-mcp-server)
 
 ## Application Key Concepts
 
