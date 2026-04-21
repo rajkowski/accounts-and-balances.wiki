@@ -4,6 +4,8 @@ Accounts and Balances for macOS includes a full AppleScript scripting interface.
 
 The scripting dictionary is defined in `Accounts/Scripting/Accounts.sdef`.
 
+There's even an Open Source [Accounts and Balances MCP server](https://github.com/rajkowski/accounts-and-balances-mcp-server#accounts-and-balances-mcp-server) you can use with a desktop chat client like Claude Desktop or LLM Studio.
+
 ---
 
 ## Permissions
