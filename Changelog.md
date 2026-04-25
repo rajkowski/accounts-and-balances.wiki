@@ -17,6 +17,12 @@ The app is designed for day-to-day finance tracking with these foundational feat
 
 ## Release Notes
 
+### Release 5.1
+
+- Added Biometric App Lock - Added a setting to lock the app with Face ID, Touch ID, or Optic ID, when available, while allowing widget information to update.
+- Timeline Improvements - In the upcoming timeline view, transfers now appear in the list under both related accounts.
+- Performance Improvements - Improved overall app performance.
+
 ### Release 5.0
 
 - Added AppleScript automation on macOS (after enabling AppleScript in Settings) to read, update, and create financial data from scripts and external tools
