@@ -21,6 +21,10 @@ The app is designed for day-to-day finance tracking with these foundational feat
 
 - When editing a recurring transaction, instead of a single field to edit with the previous amount, the previous amount is shown and a separate field is used to input the new amount.
 
+### Release 5.1.1
+
+- Minor fix so that app lock now supports a lenient fallback to your device passcode or password when Face ID, Touch ID, or Optic ID cannot be used.
+
 ### Release 5.1
 
 - Added Biometric App Lock - Added a setting to lock the app with Face ID, Touch ID, or Optic ID, when available, while allowing widget information to update.
