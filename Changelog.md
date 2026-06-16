@@ -17,6 +17,21 @@ The app is designed for day-to-day finance tracking with these foundational feat
 
 ## Release Notes
 
+### Release 6.0
+
+- The app now opens directly to the full account list, reducing taps and making navigation between folders and accounts quicker.
+- Account graphs are shown next to account names, either timeline or trend graphs based on your account preferences.
+- Timeline views hide days without transactions for a clearer, more compact list.
+- You can now share and copy simple lists of accounts, entities, and upcoming transactions, with a tap.
+- Export and schedule saving lists of accounts, entities, and upcoming transactions on macOS.
+- Reconcile lets you compare your entries with statements. If there's a discrepancy then you can make simple adjustments.
+- Creating entities is faster from the toolbar and macOS menu.
+- On iPhone, Timeline, Entities, and Snapshots are now shown as tabs instead of being nested in a menu.
+- Fixed an iPhone issue where navigating away and back could scroll the list to Today.
+- Improved account list balance refresh behavior after transaction edits.
+- Removed duplicate transfer items showing in the Upcoming Transactions widget.
+- Minor updates throughout
+
 ### Release 5.2
 
 - When editing a recurring transaction, instead of a single field to edit with the previous amount, the previous amount is shown and a separate field is used to input the new amount.
