@@ -17,6 +17,12 @@ The app is designed for day-to-day finance tracking with these foundational feat
 
 ## Release Notes
 
+### Release 6.1
+
+- Startup Privacy Controls - Choose whether account balances and net worth are shown or hidden at startup, and reveal or hide them anytime.
+- Value Change Indicators - Account snapshots now show both the value change amount and percent change for the selected range.
+- UI and Navigation Polish - Charts now include colors and shading. Date range selection is remembered when switching between accounts. Account navigation order is now Timeline, Snapshots, Entities. Account buttons were updated so Reconcile is a primary toolbar action. Font sizing is more consistent across views, and Reconcile page text wrapping was fixed. Entities can be sorted.
+
 ### Release 6.0
 
 - The app now opens directly to the full account list, reducing taps and making navigation between folders and accounts quicker.
